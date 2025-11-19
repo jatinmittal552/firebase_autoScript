@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Apple",
+    "image": "https://firebasestorage.googleapis.com/v0/b/swadeshi-51dc1.firebasestorage.app/o/categories%2Ffruits%2Fapple-min.jpg?alt=media&token=b6bc54f1-64c6-4a2c-b75d-02210d02fc87",
+    "price": 80,
+    "unit": "kg"
+  },
+  {
+    "name": "Banana",
+    "image": "https://firebasestorage.googleapis.com/v0/b/swadeshi-51dc1.firebasestorage.app/o/categories%2Ffruits%2Fbanana-min.jpg?alt=media&token=66a29821-2189-436a-a6a1-61734028e2ef",
+    "price": 40,
+    "unit": "dozen"
+  },
+  {
+    "name": "Milk",
+    "image": "https://firebasestorage.googleapis.com/v0/b/swadeshi-51dc1.firebasestorage.app/o/categories%2Fdairy%2Fmilk-min.png?alt=media&token=009ebf12-9201-487d-924c-1e096011f069",
+    "price": 69,
+    "unit": "liter"
+  },
+  {
+    "name": "Butter",
+    "image": "https://firebasestorage.googleapis.com/v0/b/swadeshi-51dc1.firebasestorage.app/o/categories%2Fdairy%2Fbutter-min.jpg?alt=media&token=8305b09d-3281-41ef-9b77-b8d9a1b33f21",
+    "price": 50,
+    "unit": "pack"
+  },
+  {
+    "name": "Tomato",
+    "image": "https://firebasestorage.googleapis.com/v0/b/swadeshi-51dc1.firebasestorage.app/o/categories%2Fvegetables%2Ftomato-min.jpg?alt=media&token=7c326657-b2bb-4de5-8b79-cea93cb8ad01",
+    "price": 30,
+    "unit": "kg"
+  },
+  {
+    "name": "Potato",
+    "image": "https://firebasestorage.googleapis.com/v0/b/swadeshi-51dc1.firebasestorage.app/o/categories%2Fvegetables%2Fpotato-min.jpg?alt=media&token=0394d35f-030c-4709-a285-3488322a1699",
+    "price": 25,
+    "unit": "kg"
+  },
+  {
+    "name": "Rice",
+    "image": "https://firebasestorage.googleapis.com/v0/b/swadeshi-51dc1.firebasestorage.app/o/categories%2Fgrocery%2Frice-min.jpg?alt=media&token=1f898d1d-841e-4271-9202-e575cf41936d",
+    "price": 50,
+    "unit": "kg"
+  },
+  {
+    "name": "Orange Juice",
+    "image": "https://firebasestorage.googleapis.com/v0/b/swadeshi-51dc1.firebasestorage.app/o/categories%2Fjuices%2Forange_juice-min.jpg?alt=media&token=56d42025-daf3-4b24-ad4d-71eae239be3b",
+    "price": 50,
+    "unit": "Medium"
+  },
+  {
+    "name": "Cheese",
+    "image": "https://firebasestorage.googleapis.com/v0/b/swadeshi-51dc1.firebasestorage.app/o/categories%2Fdairy%2Fcheese-min.jpg?alt=media&token=56d4b203-dd18-401e-b070-219aa8dc685f",
+    "price": 25,
+    "unit": "pack"
+  },
+  {
+    "name": "Extension Cord",
+    "image": "https://firebasestorage.googleapis.com/v0/b/swadeshi-51dc1.firebasestorage.app/o/categories%2Felectrical%2Fextension_cord-min.jpg?alt=media&token=001aaca7-fab5-46bc-8497-9ebbb6ccad3b",
+    "price": 250,
+    "unit": "unit"
+  }
+]

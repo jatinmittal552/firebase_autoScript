@@ -1,0 +1,95 @@
+[
+  {
+    "userId": "69z1ygHEkGdAX0W0SGQAmCHZOrg1",
+    "notifications":[ 
+      {
+        "type": "promotion",
+        "title": "Special Offer",
+        "body": "Get 20% off on your next purchase! Use code: WELCOME20",
+        "timestamp": "",
+        "isRead": false,
+        "data": {
+          "promotionId": "PROMO123",
+          "discountCode": "WELCOME20",
+          "validUntil": "Timestamp.fromDate(now.add(Duration(days: 7)))"
+        }
+      },
+      {
+        "type": "order",
+        "title": "Order Shipped",
+        "body": "Your order #12344 is on its way! Track your delivery.",
+        "timestamp": "Timestamp.fromDate(now.subtract(Duration(hours: 5)))",
+        "isRead": true,
+        "data": {
+          "orderId": "12344",
+          "status": "shipped",
+          "trackingNumber": "TRK123456"
+        }
+      },
+      {
+        "type": "system",
+        "title": "App Update Available",
+        "body": "New features and improvements are waiting for you! Update now.",
+        "timestamp": "Timestamp.fromDate(now.subtract(Duration(days: 1)))",
+        "isRead": false,
+        "data": {
+          "version": "2.0.0",
+          "updateUrl": "https://play.google.com/store/apps/details?id=com.swadeshi.app"
+        }
+      },
+      {
+        "type": "promotion",
+        "title": "Flash Sale",
+        "body": "Hurry! 50% off on all electronics ends in 2 hours.",
+        "timestamp": "Timestamp.fromDate(now.subtract(Duration(days: 2)))",
+        "isRead": true,
+        "data": {
+          "promotionId": "FLASH123",
+          "category": "electronics",
+          "endTime": "Timestamp.fromDate(now.add(Duration(hours: 2)))"
+        }
+      }
+    ]
+  },
+
+  {
+    "userId": "EfDFvfMbaSbdH5QBGRFCC6eRBGw1",
+    "notifications":[
+      {
+        "type": "order",
+        "title": "Order Confirmed",
+        "body": "Your order #12343 has been confirmed and is being processed.",
+        "timestamp": "Timestamp.fromDate(now.subtract(Duration(days: 3)))",
+        "isRead": true,
+        "data": {
+          "orderId": "12343",
+          "status": "confirmed",
+          "estimatedDelivery": "Timestamp.fromDate(now.add(Duration(days: 2)))"
+        }
+      },
+      {
+        "type": "system",
+        "title": "New Feature",
+        "body": "Check out our new AR feature to visualize products in your space!",
+        "timestamp": "Timestamp.fromDate(now.subtract(Duration(days: 4)))",
+        "isRead": true,
+        "data": {
+          "featureName": "AR View",
+          "tutorialUrl": "https://swadeshi.app/ar-tutorial"
+        }
+      },
+      {
+        "type": "promotion",
+        "title": "Birthday Special",
+        "body": "Happy Birthday! Enjoy a special 30% discount on your next purchase.",
+        "timestamp": "Timestamp.fromDate(now.subtract(Duration(days: 5)))",
+        "isRead": true,
+        "data": {
+          "promotionId": "BDAY123",
+          "discountCode": "BIRTHDAY30",
+          "validUntil": "Timestamp.fromDate(now.add(Duration(days: 7)))"
+        }
+      }
+    ]
+  }
+]
